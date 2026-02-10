@@ -1,0 +1,26 @@
+[package]
+name = "mini-sails"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+description = "Procedural macros for simplified sails-rs"
+
+[lib]
+proc-macro = true
+
+[features]
+passthrough = []
+debug = []
+
+[dependencies]
+proc-macro2.workspace = true
+quote.workspace = true
+syn.workspace = true
+proc-macro-error2.workspace = true
+convert_case.workspace = true
+inventory = "0.3"
+
+[dev-dependencies]
+trybuild = "1.0"
+sails_rs = { path = "../sails_rs" }
